@@ -1,0 +1,26 @@
+{
+  "info": {
+    "_postman_id": "5825070e-9bf0-4c1d-8598-d5d57a82d586",
+    "name": "todos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "4bb310a6-4aa7-4605-8781-88773a7e1b86"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://example.com",
+          "protocol": "https",
+          "host": [
+            "example",
+            "com"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
